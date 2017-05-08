@@ -13,20 +13,20 @@ In der Applikation haben angemeldete User die Möglichkeit Events selbst einzust
 
 ### SRP Analyse 
 
-Der Dienstgeber stellt die Plattform 
-Der Dienstgeber stellt den Hauptspeicher (Langzeitspeicher)
-Der Dienstgeber stellt das Framework (Benutzeroberfläche)
-Der Dienstgeber kümmert sich um das Speichern der Events welches über den Dienstnehmer vom Client bezogen wird
+Der Dienstgeber stellt die Plattform  
+Der Dienstgeber stellt den Hauptspeicher (Langzeitspeicher)  
+Der Dienstgeber stellt das Framework (Benutzeroberfläche)  
+Der Dienstgeber kümmert sich um das Speichern der Events welches über den Dienstnehmer vom Client bezogen wird  
+  
+
+Der Dienstnehmer stellt die Verbindung (Dienstgeber zu Client)  
+Der Dienstnehmer bezieht Daten von Dienstgeber  
+Der Dienstnehmer bezieht Daten von Client  
+Der Dienstnehmer macht den Abgleich der Daten (Client/Dienstgeber wegen Echtzeit Abgleich)  
+Der Dienstnehmer stellt den Zwischenspeicher (Cache)  
 
 
-Der Dienstnehmer stellt die Verbindung (Dienstgeber zu Client)
-Der Dienstnehmer bezieht Daten von Dienstgeber
-Der Dienstnehmer bezieht Daten von Client
-Der Dienstnehmer macht den Abgleich der Daten (Client/Dienstgeber wegen Echtzeit Abgleich)
-Der Dienstnehmer stellt den Zwischenspeicher (Cache)
 
-
-
-Der Client bezieht Daten von Dienstgeber
-Der Client stellt Daten an Dienstnehmer
-Der Client stellt Daten an Dienstgeber
+Der Client bezieht Daten von Dienstgeber  
+Der Client stellt Daten an Dienstnehmer  
+Der Client stellt Daten an Dienstgeber  
