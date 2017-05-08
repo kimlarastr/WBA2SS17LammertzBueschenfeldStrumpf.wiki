@@ -10,3 +10,23 @@ Dienstnutzer
 ## Das Projekt
 
 In der Applikation haben angemeldete User die Möglichkeit Events selbst einzustellen, zu bewerten oder nach bestimmten Events zu suchen. Dabei stehen wird immer Beginn des Events, Ort, Dauer und Preis, sofern ein Preis für den Einlass gefordert wird. Auch werden die verschiedenen Events jeweils in Altersgruppen (ab 16, ab 18) unterteilt. Durch das Bewertungstool kann jeder User sehen, ob sich ein Besuch tatsächlich lohnt oder ob man lieber weiter suchen oder aber zu Hause bleiben sollte. Als nicht angemeldeter User hat man (nur) die Möglichkeit alle Events auf einen Blick zu haben.
+
+### SRP Analyse 
+
+Der Dienstgeber stellt die Plattform 
+Der Dienstgeber stellt den Hauptspeicher (Langzeitspeicher)
+Der Dienstgeber stellt das Framework (Benutzeroberfläche)
+Der Dienstgeber kümmert sich um das Speichern der Events welches über den Dienstnehmer vom Client bezogen wird
+
+
+Der Dienstnehmer stellt die Verbindung (Dienstgeber zu Client)
+Der Dienstnehmer bezieht Daten von Dienstgeber
+Der Dienstnehmer bezieht Daten von Client
+Der Dienstnehmer macht den Abgleich der Daten (Client/Dienstgeber wegen Echtzeit Abgleich)
+Der Dienstnehmer stellt den Zwischenspeicher (Cache)
+
+
+
+Der Client bezieht Daten von Dienstgeber
+Der Client stellt Daten an Dienstnehmer
+Der Client stellt Daten an Dienstgeber
