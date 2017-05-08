@@ -5,7 +5,6 @@ Alina geht am Wochenende gerne aus und lernt neue Leute kennen. Doch herauszufin
 ## Lösungsansatz
 
 Es soll eine Applikation entwickelt werden, durch die man auf einen Blick alle Events der Stadt im Blick hat und so entscheiden kann, wohin man am Ende gehen möchte. Dabei kann es sich um Partys (in Bars, Clubs...) oder auch um Konzerte im Ort handeln. 
-Dienstnutzer
 
 ## Das Projekt
 
