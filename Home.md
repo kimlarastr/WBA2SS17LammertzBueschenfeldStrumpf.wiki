@@ -1,1 +1,5 @@
-Welcome to the WBA2SS17LammertzBueschenfeldStrumpf wiki!
+## Gruppenmitglieder
+
+* Kimberly Strumpf
+* Alina Büschenfeld
+* Marie Lammert
