@@ -22,7 +22,9 @@ Response mittels Javascript
 
 ## Was sind wesentliche Elemente der Domäne?
 
+
 ## Was sind die wesentlichen Elemente des Vertrages
+http://code.google.com/apis/maps/terms.html
 
 ## URIs für Dokumentation und Endpunkt
 API Endpoint https: www.google.com/maps/embed/v1/
