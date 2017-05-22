@@ -20,3 +20,13 @@ Mit dem Modus Directions werden der Weg zwischen zwei (oder mehr) angegebenen Pu
 ## Zugrundeliegens Datenmodell
 Response mittels Javascript
 
+## Was sind wesentliche Elemente der Domäne?
+
+## Was sind die wesentlichen Elemente des Vertrages
+
+## URIs für Dokumentation und Endpunkt
+API Endpoint https: www.google.com/maps/embed/v1/
+API Portal  https://developers.google.com/maps/
+
+
+## Detailierte Beschreibung:
