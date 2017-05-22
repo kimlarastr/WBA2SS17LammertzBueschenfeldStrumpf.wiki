@@ -20,6 +20,12 @@ Mit dem Modus Directions werden der Weg zwischen zwei (oder mehr) angegebenen Pu
 ## Zugrundeliegens Datenmodell
 Response mittels Javascript
 
+## Elemente des Domänenmodell
+- Straßen
+- Städte / Stadtteile
+- Orte (z.B. Geschäfte)
+- Haltestellen öffentlicher Verkehrsmittel
+
 
 ## Was sind die wesentlichen Elemente des Vertrages
 Bei Google Maps gibt es verschiedene Vertrag Modelle in welchen festgelegt wird wie man etwas nutzen kann.
