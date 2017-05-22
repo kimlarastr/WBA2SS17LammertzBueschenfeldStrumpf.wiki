@@ -39,7 +39,8 @@ Keine live Bewertungen
 ## Fallback: 
 Bisherige Bewertungen der Veranstaltung anzeigen – Nutzer aktivieren den Dienst zu nutzen durch evtl.  Vergütungen
 
-(## Fail-Kriterium: 
+(
+## Fail-Kriterium: 
 Location kann nicht geortet werden
 ## Fallback: 
 Ort kann manuell eingegeben werden
