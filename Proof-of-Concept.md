@@ -30,7 +30,16 @@ Zeigt man Interesse an diesem Event erhält man eine push Nachricht sobald ein a
              Informationen eingetragen wurden.
 
 
-## Fail-Kriterium: 
+
+# 3. Fall
+##Beschreibung
+User will live Bewertete Veranstaltungen finden
+## Fail Kriterium: 
+Keine live Bewertungen 
+## Fallback: 
+Bisherige Bewertungen der Veranstaltung anzeigen – Nutzer aktivieren den Dienst zu nutzen durch evtl.  Vergütungen
+
+(## Fail-Kriterium: 
 Location kann nicht geortet werden
 ## Fallback: 
 Ort kann manuell eingegeben werden
@@ -40,7 +49,4 @@ Keine Veranstaltungen in der Umgebung
 User bitten Veranstaltungen einzutragen 
 alternative Veranstaltungen in anderen Orten anzeigen 
 Verbinden mit Facebook Veranstaltungen
-## Fail Kriterium: 
-Keine live Bewertungen 
-## Fallback: 
-Bisherige Bewertungen der Veranstaltung anzeigen – Nutzer aktivieren den Dienst zu nutzen durch evtl.  Vergütungen
+)
