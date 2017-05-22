@@ -1,0 +1,23 @@
+# Google Maps
+
+## Ziel
+Durch das einbetten von Google Maps soll der Nutzer schnell und einfach den Veranstaltungsort finden
+
+## Bereitstellung folgender Daten
+Mit Google Maps Embed API können Sie eine interaktive Karte oder ein Street View-Panorama mithilfe einer einfachen HTTP-Anforderung auf Ihrer Website platzieren. Sie können sie einfach in Ihre Webseite oder Ihren Blog einbetten, indem Sie die Google Maps Embed API-URL als Attribut src im IFrame festlegen.
+
+
+## Bereitgestellte Funktionen:
+Google stellt dem Developer mehrer Modis zur Verfügung mit welcher er die Karten Funktion am besten Nutzen kann.
+Für das Projekt sind Folgende Modis interessant:
+
+### Modus „Place“
+Mit dem Modus Place wird eine bestimmte Stelle oder Adresse auf der Karte durch eine Pinnnadel gekennzeichnet, wie z. B. Sehenswürdigkeit, Geschäft, geografische Gegebenheit oder Stadt.
+
+### Modus „Directions“
+Mit dem Modus Directions werden der Weg zwischen zwei (oder mehr) angegebenen Punkten auf der Karte, die Entfernung und die Reisezeit angezeigt.
+
+## Zugrundeliegens Datenmodell
+Response mittels Javascript
+
+
