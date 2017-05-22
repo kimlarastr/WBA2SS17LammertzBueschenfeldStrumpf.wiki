@@ -20,10 +20,10 @@ Mit dem Modus Directions werden der Weg zwischen zwei (oder mehr) angegebenen Pu
 ## Zugrundeliegens Datenmodell
 Response mittels Javascript
 
-## Was sind wesentliche Elemente der Domäne?
-
 
 ## Was sind die wesentlichen Elemente des Vertrages
+Bei Google Maps gibt es verschiedene Vertrag Modelle in welchen festgelegt wird wie man etwas nutzen kann.
+nimmt man z.B. https://developers.google.com/maps/pricing-and-plans/
 http://code.google.com/apis/maps/terms.html
 
 ## URIs für Dokumentation und Endpunkt
@@ -31,4 +31,3 @@ API Endpoint https: www.google.com/maps/embed/v1/
 API Portal  https://developers.google.com/maps/
 
 
-## Detailierte Beschreibung:
