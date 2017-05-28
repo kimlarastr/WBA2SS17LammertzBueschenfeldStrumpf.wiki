@@ -3,7 +3,7 @@
 
 |Ressource|Methode|Semantik          |Content-Type(res)|Content-Type(req)|
 |:-------|:--------|:------------------|:-----------------|:-----------------|
-|/   |Get      |Anzeige eines Login/Register Feldes                  | application/JSON                |                 |
+|/   |GET    |Anzeige eines Login/Register Feldes                  | application/JSON                |                 |
 |/login |GET | Erzeugen des Login Feldes | application/JSON | |
 |/register|GET | Erzeugen des Register Feldes | application/JSON | |
 |/login |PUT  | Absenden des Login Formulares | | |
@@ -13,10 +13,13 @@
 
 |Ressource|Methode|Semantik          |Content-Type(res)|Content-Type(req)|
 |:-------|:--------|:------------------|:-----------------|:-----------------|
-|/Event |Get| Zeige bestehende Events an| | |
+|/Event |GET| Zeige bestehende Events an| | |
 |/Event |PUT| Erstelle neues Event | | |
 |/Event |POST | Aktualisiere Event | | |
-|/Event |Delete| Lösche Event, wenn selbst erstellt | | |
-
+|/Event |DELETE| Lösche Event, wenn selbst erstellt | | |
+|/Bewertung | GET | Zeige Bewertung von aktuellem Event | | |
+|/Bewertung | PUT | Erstelle neue Echtzeit Bewertung | | |
+|/Bewertung | POST| Aktualiesere Bewertung, solange Event andauert | | | 
+|/Bewertung | DELETE | Lösche Bewertung, wenn selbst erstellt
 
                  
